@@ -1,0 +1,69 @@
+{
+  "agent_name": "Learning Assistant Agent",
+  "agent_id": "6986f143f5a1ea08fb05f686",
+  "agent_purpose": "AI tutor that answers student questions about AI, ML, and programming using knowledge base materials",
+  "description": "Provides educational responses with explanations, examples, and related topics for AI/ML/programming questions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources_found": "boolean",
+      "related_topics": [
+        "string"
+      ],
+      "examples": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Gradient descent is an optimization algorithm commonly used in machine learning and deep learning to minimize a function, such as a loss or cost function. The idea is to find the set of parameters (like weights in a neural network) that make the function as small as possible.\n\nHere's how it works in simple steps:\n1. Start with some initial guess for the parameters.\n2. Compute the value of the loss function and its gradient (which tells us the direction in which the function increases the fastest).\n3. Update each parameter by taking a small step in the opposite direction of the gradient (hence 'descent') so that you move towards a lower value of the function.\n4. Repeat this process many times, gradually approaching the minimum.\n\nA helpful analogy is hiking down a hill in the fog: at each step, you feel which direction is steepest downward and take a small step that way.\n\nGradient descent comes in different flavors:\n- Batch Gradient Descent: Uses all data at once to compute the gradient.\n- Stochastic Gradient Descent (SGD): Uses one data point at a time, making updates faster but more variable.\n- Mini-batch Gradient Descent: Uses small groups of data for each update, balancing speed and consistency.\n\nIt's widely used in training machine learning algorithms, especially neural networks.",
+      "sources_found": false,
+      "related_topics": [
+        "optimization algorithms",
+        "loss function",
+        "machine learning",
+        "deep learning"
+      ],
+      "examples": [
+        "Adjusting weights in a neural network using gradient descent to minimize prediction error.",
+        "Using gradient descent to fit a line to data points in linear regression."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Learning Assistant Agent",
+      "timestamp": "2024-06-13T10:25:29Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T08:02:12.136375",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Gradient descent is an optimization algorithm commonly used in machine learning and deep learning to minimize a function, such as a loss or cost function. The idea is to find the set of parameters (like weights in a neural network) that make the function as small as possible.\n\nHere's how it works in simple steps:\n1. Start with some initial guess for the parameters.\n2. Compute the value of the loss function and its gradient (which tells us the direction in which the function increases the fastest).\n3. Update each parameter by taking a small step in the opposite direction of the gradient (hence 'descent') so that you move towards a lower value of the function.\n4. Repeat this process many times, gradually approaching the minimum.\n\nA helpful analogy is hiking down a hill in the fog: at each step, you feel which direction is steepest downward and take a small step that way.\n\nGradient descent comes in different flavors:\n- Batch Gradient Descent: Uses all data at once to compute the gradient.\n- Stochastic Gradient Descent (SGD): Uses one data point at a time, making updates faster but more variable.\n- Mini-batch Gradient Descent: Uses small groups of data for each update, balancing speed and consistency.\n\nIt's widely used in training machine learning algorithms, especially neural networks.",
+      "sources_found": false,
+      "related_topics": [
+        "optimization algorithms",
+        "loss function",
+        "machine learning",
+        "deep learning"
+      ],
+      "examples": [
+        "Adjusting weights in a neural network using gradient descent to minimize prediction error.",
+        "Using gradient descent to fit a line to data points in linear regression."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Learning Assistant Agent",
+      "timestamp": "2024-06-13T10:25:29Z"
+    }
+  },
+  "test_passed": true
+}

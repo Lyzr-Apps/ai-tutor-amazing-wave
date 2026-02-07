@@ -1,0 +1,24 @@
+{
+  "workflow_name": "AI Learning Assistant",
+  "pattern": "single_agent_with_knowledge_base",
+  "agents": {
+    "learning_assistant_agent": {
+      "agent_id": "6986f143f5a1ea08fb05f686",
+      "name": "Learning Assistant Agent",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "6986f137de7de278e55d2c7b",
+      "rag_name": "aimlcoursematerialsc7bl"
+    }
+  },
+  "knowledge_bases": {
+    "ai_ml_course_materials": {
+      "rag_id": "6986f137de7de278e55d2c7b",
+      "rag_name": "aimlcoursematerialsc7bl",
+      "name": "AI/ML Course Materials",
+      "description": "Knowledge base containing course materials, AI/ML documentation, and programming learning resources"
+    }
+  },
+  "created_at": "2026-02-07T00:00:00Z",
+  "status": "ready"
+}
